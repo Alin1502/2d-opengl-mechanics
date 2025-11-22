@@ -1,0 +1,17 @@
+#version 330 core
+
+uniform vec4 color;
+
+// Output data
+out vec4 fragCol;
+out vec4 FragColor;
+
+in vec3 ourColor;
+in vec2 TexCoord;
+
+void main()
+{
+	// Output color from main
+	fragCol = color;
+	//FragColor = texture(ourTexture, TexCoord);
+}
